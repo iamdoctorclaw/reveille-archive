@@ -1,0 +1,57 @@
+name: reveille
+description: The Alarm That Judges You - A snarky alarm clock app
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  provider: ^6.1.1
+  
+  # Local Storage
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  
+  # Notifications & Alarms
+  flutter_local_notifications: ^17.0.0
+  android_alarm_manager_plus: ^4.0.1
+  awesome_notifications: ^0.9.3+1
+  
+  # Sensors
+  sensors_plus: ^4.0.2
+  pedometer: ^4.0.1
+  
+  # Audio
+  audioplayers: ^6.0.0
+  
+  # Utils
+  intl: ^0.19.0
+  uuid: ^4.2.2
+  shared_preferences: ^2.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.8
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/sounds/
+
+  fonts:
+    - family: RobotoMono
+      fonts:
+        - asset: assets/fonts/RobotoMono-Regular.ttf
+        - asset: assets/fonts/RobotoMono-Bold.ttf
+          weight: 700
